@@ -26,7 +26,7 @@ import {
 } from "@progress/kendo-svg-icons";
 import { SvgIcon } from "@progress/kendo-vue-common";
 
-const is = (fileName, ext) => new RegExp(`.${ext}\$`).test(fileName);
+const is = (fileName, ext) => fileName.endsWith(`.${ext}`);
 export default {
   components: {
     TreeView,
@@ -95,7 +95,7 @@ export default {
         return filePdfIcon;
       } else if (is(text, "html")) {
         return html5Icon;
-      } else if (is(text, "jpg|png")) {
+      } else if (is(text, "jpg") || is(text, "png")) {
         return imageIcon;
       } else {
         return "";

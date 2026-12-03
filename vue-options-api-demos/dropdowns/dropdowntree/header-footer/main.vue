@@ -35,7 +35,7 @@ import {
 } from "@progress/kendo-vue-dropdowns";
 import { processTreeData, expandedState } from "./tree-data-operations";
 import { data } from "./tree-data";
-const is = (fileName, ext) => new RegExp(`.${ext}\$`).test(fileName);
+const is = (fileName, ext) => fileName.endsWith(`.${ext}`);
 
 const dataItemKey = "id";
 const selectField = "selected";
@@ -80,7 +80,7 @@ export default {
         return 'k-icon k-i-file-pdf';
       } else if (is(text, 'html')) {
         return 'k-icon k-i-html';
-      } else if (is(text, 'jpg|png')) {
+      } else if (is(text, 'jpg') || is(text, 'png')) {
         return 'k-icon k-i-image';
       } else {
         return '';
