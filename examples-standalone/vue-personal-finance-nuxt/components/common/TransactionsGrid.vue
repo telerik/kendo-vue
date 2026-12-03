@@ -70,7 +70,7 @@ import { Button as KButton } from "@progress/kendo-vue-buttons";
 import { fileExcelIcon, filePdfIcon } from "@progress/kendo-svg-icons";
 import { process } from "@progress/kendo-data-query";
 import { saveExcel } from "@progress/kendo-vue-excel-export";
-import { gridTransactions } from "../data/transactions";
+import { gridTransactions } from "../../data/transactions";
 import StatusBadge from "./StatusBadge.vue";
 import CustomCell from "./CustomCell.vue";
 // import { GridPdfExport } from '@progress/kendo-vue-pdf';

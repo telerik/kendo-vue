@@ -89,7 +89,7 @@ import {
   bondsYearlyData,
   realEstateYearlyData,
   stocksYearlyData,
-} from "../data/cashflow-data";
+} from "../../data/cashflow-data";
 import { displayCurrencySign } from "@/utils/currency-converter";
 
 const currency = inject("currency");

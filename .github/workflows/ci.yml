@@ -50,16 +50,22 @@ jobs:
             npm ci
             npm run build
 
-      - name: Build Vue Personal Finance Nuxt app
-        working-directory: ./examples-standalone/vue-personal-finance-nuxt
-        if: steps.changes.outputs.vue-personal-finance-nuxt == 'true'
+      - name: Build Kendo Vue app
+        working-directory: ./examples-standalone/kendo-vue-tailwind
+        if: steps.changes.outputs.kendo-vue-tailwind == 'true'
         run: |
           npm ci
           npm run build
 
-      - name: Build Kendo Vue app
-        working-directory: ./examples-standalone/kendo-vue-tailwind
-        if: steps.changes.outputs.kendo-vue-tailwind == 'true'
+      - name: Use NodeJS v24 for Personal Finance
+        if: steps.changes.outputs.vue-personal-finance-nuxt == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Build Vue Personal Finance Nuxt app
+        working-directory: ./examples-standalone/vue-personal-finance-nuxt
+        if: steps.changes.outputs.vue-personal-finance-nuxt == 'true'
         run: |
           npm ci
           npm run build

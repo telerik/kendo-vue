@@ -4,7 +4,9 @@ Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduct
 
 ## Setup
 
-Make sure to install dependencies:
+Use Node.js 24.15 or later in the Node 24 series, as in CI. Nuxt also
+supports Node.js 22.22.3 or later in the Node 22 series and Node.js 26 or later.
+Then install dependencies:
 
 ```bash
 # npm

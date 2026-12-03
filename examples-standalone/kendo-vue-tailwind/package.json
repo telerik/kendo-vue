@@ -11,6 +11,7 @@
     "deploy": "gh-pages -d build"
   },
   "dependencies": {
+    "@progress/kendo-licensing": "^1.13.1",
     "@progress/kendo-theme-default": "^12.2.3",
     "@progress/kendo-vue-layout": "^7.0.1",
     "@tailwindcss/vite": "^4.1.11",
@@ -23,6 +24,6 @@
     "gh-pages": "^6.1.1",
     "typescript": "~5.8.3",
     "vite": "^7.3.8",
-    "vue-tsc": "^2.2.12"
+    "vue-tsc": "^3.3.14"
   }
 }

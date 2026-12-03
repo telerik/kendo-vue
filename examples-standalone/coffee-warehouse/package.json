@@ -15,7 +15,7 @@
     "@progress/kendo-date-math": "^1.5.14",
     "@progress/kendo-drawing": "latest",
     "@progress/kendo-intl": "latest",
-    "@progress/kendo-licensing": "latest",
+    "@progress/kendo-licensing": "^1.13.1",
     "@progress/kendo-smartpaste-common": "1.0.0",
     "@progress/kendo-svg-icons": "5.4.0",
     "@progress/kendo-theme-meridian": "14.5.0",
@@ -52,18 +52,11 @@
     "vue": "^3.2.37",
     "vue-router": "^4.1.3"
   },
-  "overrides": {
-    "esbuild": "^0.25.0",
-    "form-data": "^2.5.4",
-    "tough-cookie": "^4.1.3"
-  },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",
     "@vue/compiler-sfc": "^3.0.4",
-    "eslint": "^7.5.0",
-    "eslint-plugin-vue": "^7.2.0",
     "sass": "^1.54.4",
     "sass-loader": "^13.2.0",
-    "vite": "^5.4.21"
+    "vite": "^6.4.4"
   }
 }
