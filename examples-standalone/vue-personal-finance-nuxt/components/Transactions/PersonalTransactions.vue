@@ -61,7 +61,7 @@ import { Button as KButton } from "@progress/kendo-vue-buttons";
 import { fileExcelIcon, filePdfIcon } from "@progress/kendo-svg-icons";
 import { process } from "@progress/kendo-data-query";
 import { saveExcel } from "@progress/kendo-vue-excel-export";
-import { gridTransactions } from "../data/transactions";
+import { gridTransactions } from "../../data/transactions";
 import StatusBadge from "@/components/common/StatusBadge.vue";
 import CustomCell from "@/components/common/CustomCell.vue";
 import { displayCurrencyValue } from "@/utils/currency-converter";
