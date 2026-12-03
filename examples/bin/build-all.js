@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 const path = require('path');
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
 const { readdirSync } = require('fs');
 
 const projectsDir = path.resolve(__dirname, '../projects');
@@ -14,8 +14,11 @@ projects.forEach(name => {
   console.log(`Building ${name}`);
 
   const dir = path.join(projectsDir, name);
-  const cmd = `node --max_old_space_size=8192 build --no-progress ${name}`;
-  execSync(cmd, { stdio: 'inherit', windowsHide: true, cwd: dir });
+  execFileSync(process.execPath, ['--max_old_space_size=8192', 'build', '--no-progress', name], {
+    stdio: 'inherit',
+    windowsHide: true,
+    cwd: dir
+  });
 
   console.log('Success.\n');
 });

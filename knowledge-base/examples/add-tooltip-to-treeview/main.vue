@@ -22,7 +22,7 @@
 import { TreeView } from '@progress/kendo-vue-treeview';
 import { Tooltip } from '@progress/kendo-vue-tooltip';
 
-const is = (fileName, ext) => new RegExp(`.${ext}\$`).test(fileName);
+const is = (fileName, ext) => fileName.endsWith(`.${ext}`);
 export default {
   components: {
     TreeView,
@@ -116,7 +116,7 @@ export default {
         return 'k-icon k-i-file-pdf';
       } else if (is(text, 'html')) {
         return 'k-icon k-i-html';
-      } else if (is(text, 'jpg|png')) {
+      } else if (is(text, 'jpg') || is(text, 'png')) {
         return 'k-icon k-i-image';
       } else {
         return '';
